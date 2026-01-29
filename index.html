@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toronto Vaughan Plumbing & Drains</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Manrope", "sans-serif"],
+            },
+            colors: {
+              brand: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                400: "#38bdf8",
+                600: "#0284c7", // Primary Blue
+                800: "#075985",
+                900: "#0c4a6e",
+              },
+              slate: {
+                850: "#151f32",
+                900: "#0f172a",
+              },
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f1f5f9;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
+
+      .fade-up {
+        animation: fadeUp 0.8s ease-out forwards;
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50 text-slate-800 font-sans antialiased">
+    <nav
+      class="fixed w-full z-50 transition-all duration-300 bg-white/90 backdrop-blur-md border-b border-slate-200"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+          <div class="flex items-center gap-4">
+            <img
+              src="https://img1.wsimg.com/isteam/ip/54847e1f-45e3-4c45-9069-67040fdf18a7/1000003969.jpg/:/rs=h:80,cg:true,m"
+              alt="Toronto Vaughan plumbing and drains"
+              class="h-12 w-auto object-contain rounded-md shadow-sm"
+            />
+
+            <div class="hidden sm:flex flex-col">
+              <span
+                class="font-extrabold text-slate-900 leading-none tracking-tight text-lg"
+                >TORONTO VAUGHAN</span
+              >
+              <span
+                class="text-[10px] font-bold uppercase tracking-[0.2em] text-brand-600"
+                >Plumbing & Drains</span
+              >
+            </div>
+          </div>
+
+          <div class="hidden md:flex items-center gap-8">
+            <a
+              href="#"
+              class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-brand-600 transition-colors"
+              >Home</a
+            >
+            <a
+              href="#"
+              class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-brand-600 transition-colors"
+              >Services</a
+            >
+            <a
+              href="#"
+              class="text-xs font-bold uppercase tracking-widest text-slate-500 hover:text-brand-600 transition-colors"
+              >About</a
+            >
+            <a
+              href="#"
+              class="bg-slate-900 text-white px-6 py-2.5 rounded-lg text-xs font-bold uppercase tracking-widest hover:bg-brand-600 transition-all shadow-lg shadow-slate-900/10"
+            >
+              Get a Free Quote
+            </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <header
+      class="relative w-full h-[90vh] min-h-[700px] flex items-center bg-slate-900 overflow-hidden"
+    >
+      <div
+        class="relative z-20 w-full md:w-1/2 h-full flex flex-col justify-center px-6 md:px-12 lg:px-20 pt-20"
+      >
+        <div class="fade-up">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-900/50 border border-brand-500/30 text-brand-400 text-[10px] font-bold uppercase tracking-widest mb-6 backdrop-blur-sm"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-brand-400 animate-pulse"
+            ></span>
+            Available Today: Closed
+          </div>
+
+          <h1
+            class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-[1.1] tracking-tight"
+          >
+            Expert Plumbing <br />
+            <span
+              class="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-brand-200"
+              >Services in Vaughan.</span
+            >
+          </h1>
+
+          <p
+            class="text-lg text-slate-400 mb-10 max-w-lg leading-relaxed font-light"
+          >
+            Reliable plumbing solutions for homes and businesses.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button
+              class="px-8 py-4 bg-brand-600 text-white rounded-lg font-bold text-sm uppercase tracking-wider hover:bg-brand-500 transition-all shadow-[0_0_40px_-10px_rgba(14,165,233,0.5)]"
+            >
+              Get a Free Quote
+            </button>
+            <button
+              class="px-8 py-4 bg-transparent border border-slate-700 text-white rounded-lg font-bold text-sm uppercase tracking-wider hover:bg-white hover:text-slate-900 transition-all"
+            >
+              View Projects
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="absolute inset-0 md:static md:w-1/2 h-full">
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-slate-900 via-slate-900/80 to-transparent md:via-transparent z-10"
+        ></div>
+        <img
+          src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=2070&auto=format&fit=crop"
+          class="w-full h-full object-cover opacity-60 md:opacity-100"
+          alt="Modern Bathroom"
+        />
+      </div>
+    </header>
+
+    <div class="bg-white border-b border-slate-100 py-12">
+      <div
+        class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500"
+      >
+        <div
+          class="flex items-center justify-center gap-2 font-bold text-slate-800 text-xl"
+        >
+          <i class="ph-fill ph-house-line"></i> HomeStars
+        </div>
+        <div
+          class="flex items-center justify-center gap-2 font-bold text-slate-800 text-xl"
+        >
+          <i class="ph-fill ph-thumbs-up"></i> TrustedPros
+        </div>
+        <div
+          class="flex items-center justify-center gap-2 font-bold text-slate-800 text-xl"
+        >
+          <i class="ph-fill ph-google-logo"></i> Google
+        </div>
+        <div
+          class="flex items-center justify-center gap-2 font-bold text-slate-800 text-xl"
+        >
+          <i class="ph-fill ph-check-circle"></i> BestPick
+        </div>
+      </div>
+    </div>
+
+    <section class="py-24 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid md:grid-cols-2 gap-16 items-center">
+          <div>
+            <span
+              class="text-brand-600 font-bold uppercase tracking-widest text-xs mb-2 block"
+              >About Vaughan Plumbing</span
+            >
+            <h2
+              class="text-3xl md:text-4xl font-bold text-slate-900 mb-6 leading-tight"
+            >
+              Our Mission
+            </h2>
+            <p class="text-slate-600 leading-relaxed mb-6 text-lg">
+              At Toronto Vaughan Plumbing and Drains, our mission is to provide
+              top-notch plumbing services to our community. We are dedicated to
+              ensuring customer satisfaction through quality workmanship and
+              reliable service.
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 mt-8">
+              <div
+                class="p-6 bg-white rounded-xl shadow-sm border border-slate-100"
+              >
+                <i
+                  class="ph-duotone ph-wrench text-3xl text-brand-600 mb-3"
+                ></i>
+                <h3 class="font-bold text-slate-900">Workmanship</h3>
+                <p class="text-sm text-slate-500 mt-1">Quality Guaranteed</p>
+              </div>
+              <div
+                class="p-6 bg-white rounded-xl shadow-sm border border-slate-100"
+              >
+                <i
+                  class="ph-duotone ph-handshake text-3xl text-brand-600 mb-3"
+                ></i>
+                <h3 class="font-bold text-slate-900">Service</h3>
+                <p class="text-sm text-slate-500 mt-1">Reliable & Friendly</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative">
+            <div
+              class="absolute -inset-4 bg-brand-100 rounded-3xl transform rotate-3 opacity-50"
+            ></div>
+            <img
+              src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=1000&auto=format&fit=crop"
+              class="relative rounded-2xl shadow-2xl w-full h-[500px] object-cover"
+              alt="Plumber working"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="text-center mb-16">
+          <span
+            class="text-brand-600 font-bold uppercase tracking-widest text-xs mb-2 block"
+            >Portfolio</span
+          >
+          <h2 class="text-3xl font-bold text-slate-900">
+            Our plumbing projects: A showcase of excellence
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 h-[600px]">
+          <div
+            class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-2xl"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?q=80&w=1000"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              alt="Project 1"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-8"
+            >
+              <div>
+                <p
+                  class="text-brand-400 font-bold text-xs uppercase tracking-widest mb-1"
+                >
+                  Commercial
+                </p>
+                <h3 class="text-white font-bold text-2xl">
+                  Industrial Pipe Installation
+                </h3>
+              </div>
+            </div>
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1564540586988-aa4e53c3d003?q=80&w=1000&auto=format&fit=crop"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              alt="Project 2"
+            />
+          </div>
+          <div class="relative group overflow-hidden rounded-2xl">
+            <img
+              src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?q=80&w=1000"
+              class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              alt="Project 3"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-brand-50">
+      <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-8">
+        <div
+          class="bg-white p-8 rounded-2xl border border-brand-100 flex flex-col items-center text-center"
+        >
+          <div
+            class="w-16 h-16 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mb-4"
+          >
+            <i class="ph-fill ph-calendar-plus text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-slate-900 mb-2">
+            Online Appointments
+          </h3>
+          <p class="text-slate-500 font-medium">
+            New services are coming soon!
+          </p>
+        </div>
+        <div
+          class="bg-white p-8 rounded-2xl border border-brand-100 flex flex-col items-center text-center"
+        >
+          <div
+            class="w-16 h-16 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center mb-4"
+          >
+            <i class="ph-fill ph-star text-3xl"></i>
+          </div>
+          <h3 class="text-2xl font-bold text-slate-900 mb-2">
+            Satisfied customers speak out!
+          </h3>
+          <p class="text-slate-500 font-medium">Reviews coming soon!</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 bg-slate-900 relative overflow-hidden">
+      <div
+        class="absolute top-0 right-0 w-1/2 h-full bg-brand-900/20 rounded-l-[100px] transform translate-x-20"
+      ></div>
+
+      <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div
+          class="bg-brand-600 rounded-3xl p-12 md:p-16 flex flex-col md:flex-row items-center justify-between gap-12 shadow-2xl"
+        >
+          <div class="max-w-lg">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+              Subscribe
+            </h2>
+            <p class="text-brand-100 text-lg mb-8">
+              Get 10% off your first service when you subscribe to our
+              newsletter.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <input
+                type="email"
+                placeholder="Email"
+                class="px-6 py-4 rounded-lg bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:bg-white/20 w-full sm:w-auto min-w-[300px]"
+              />
+              <button
+                class="px-8 py-4 bg-white text-brand-600 font-bold rounded-lg hover:bg-brand-50 transition-colors uppercase tracking-wider text-sm"
+              >
+                Sign Up
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-8 rounded-2xl shadow-xl w-full max-w-sm transform rotate-2"
+          >
+            <h3 class="text-xl font-bold text-slate-900 mb-4">Contact Us</h3>
+            <p class="text-slate-600 text-sm mb-6">
+              Better yet, see us in person! We stay in constant communication
+              with our customers until the job is done. To get a free quote, or
+              if you have questions or special requests, just drop us a line.
+            </p>
+            <div class="flex items-start gap-4 mb-4">
+              <div
+                class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-900 shrink-0"
+              >
+                <i class="ph-fill ph-map-pin"></i>
+              </div>
+              <div>
+                <p
+                  class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1"
+                >
+                  Address
+                </p>
+                <p class="font-bold text-slate-900 text-sm">
+                  Toronto Vaughan plumbing and drains
+                </p>
+              </div>
+            </div>
+            <div class="flex items-start gap-4 mb-6">
+              <div
+                class="w-10 h-10 bg-slate-100 rounded-full flex items-center justify-center text-slate-900 shrink-0"
+              >
+                <i class="ph-fill ph-clock"></i>
+              </div>
+              <div>
+                <p
+                  class="text-xs text-slate-500 uppercase font-bold tracking-wider mb-1"
+                >
+                  Hours
+                </p>
+                <p class="font-bold text-slate-900 text-sm">Today: Closed</p>
+              </div>
+            </div>
+            <button
+              class="w-full py-3 border-2 border-slate-900 text-slate-900 font-bold rounded-lg uppercase text-xs tracking-widest hover:bg-slate-900 hover:text-white transition-all"
+            >
+              Drop us a line
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-white border-t border-slate-200 py-12">
+      <div
+        class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-6 text-center"
+      >
+        <div class="flex gap-6 mb-4">
+          <a
+            href="#"
+            class="text-slate-400 hover:text-brand-600 transition-colors"
+            ><i class="ph-fill ph-facebook-logo text-2xl"></i
+          ></a>
+          <a
+            href="#"
+            class="text-slate-400 hover:text-brand-600 transition-colors"
+            ><i class="ph-fill ph-instagram-logo text-2xl"></i
+          ></a>
+        </div>
+
+        <div class="text-slate-500 text-sm space-y-2">
+          <p>
+            Copyright © 2026 Toronto Vaughan plumbing and drains - All Rights
+            Reserved.
+          </p>
+          <p class="text-xs text-slate-400">Powered by GoDaddy</p>
+        </div>
+
+        <div
+          class="max-w-2xl bg-slate-50 p-4 rounded-lg border border-slate-100 text-xs text-slate-500 mt-8"
+        >
+          <p class="font-bold text-slate-700 mb-1">
+            This website uses cookies.
+          </p>
+          <p>
+            We use cookies to analyze website traffic and optimize your website
+            experience. By accepting our use of cookies, your data will be
+            aggregated with all other user data.
+          </p>
+          <button class="mt-2 text-brand-600 font-bold hover:underline">
+            Accept
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
